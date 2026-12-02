@@ -1,6 +1,6 @@
 ### Prasiddha Das Shrestha
 
-CS & Data Science at Knox College (Class of 2029). Building empirical LLM evaluation harnesses, deterministic Python/TypeScript developer tooling, and data-driven web systems.
+CS at Knox College (Class of 2029). Building empirical LLM evaluation harnesses, deterministic Python/TypeScript developer tooling, and data-driven web systems.
 
 ---
 
