@@ -1,17 +1,17 @@
 ### Prasiddha Das Shrestha
 
-CS at Knox College (Class of 2029). Building empirical LLM evaluation harnesses, deterministic Python/TypeScript developer tooling, and data-driven web systems.
+**AI Engineering & Systems Builder** (CS @ Knox College, Class of 2029). I investigate where intelligent systems fail, build reproducible harnesses and tools to measure them, and explain what the evidence actually changes.
 
 ---
 
-#### Shipped Systems
+#### Shipped Evidence Portfolio
 
-| Project | Stack | What It Does | Live / CI |
-| :--- | :--- | :--- | :--- |
-| **[rlhf-mode-collapse-bench](https://github.com/prasiddhadshrestha/rlhf-mode-collapse-bench)** | Python, PyTorch, Transformers, PEFT, TRL, uv, pytest | Empirical stylometry harness across `Qwen3-4B`, `Qwen3-8B`, and `Mistral-7B` quantifying RLHF entropy collapse (`-33.2%`), `DPO-286` reasoning/repetition failures (`FN-04`, `FN-05`), and a `v0.3.0` Stage 5 blind human eval exposing a Goodhart split (`65%` Flow vs. `50%` Naturalness, `49/49` pytest). | [main](https://github.com/prasiddhadshrestha/rlhf-mode-collapse-bench) · [![CI](https://github.com/prasiddhadshrestha/rlhf-mode-collapse-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/prasiddhadshrestha/rlhf-mode-collapse-bench/actions/workflows/ci.yml) |
-| **[sieve](https://github.com/prasiddhadshrestha/sieve)** | Python, PyMuPDF, scikit-learn, Pillow, uv, pytest | Deterministic zero-LLM STEM PDF duplicate & gap detector combining boilerplate pruning, Unicode math alpha-renaming, TF-IDF cosine similarity, and 64-bit Pillow `dHash` vector-diagram guards (`14/14` pytest, `0` ruff). | [Repo](https://github.com/prasiddhadshrestha/sieve) · [![CI](https://github.com/prasiddhadshrestha/sieve/actions/workflows/ci.yml/badge.svg)](https://github.com/prasiddhadshrestha/sieve/actions/workflows/ci.yml) |
-| **[spadio](https://github.com/prasiddhadshrestha/spadio)** | JavaScript, Three.js, WebGL, Web Audio API, WCAG AAA | NASA Space Apps 2026 browser prototype (Team Smooth Butter) mapping NASA Earth imagery (CO2, night lights, canopy, SST, precipitation) to live Web Audio sound across 2D and 3D globe views with spoken narration, keyboard controls, and `15` unit tests. | [Live Site](https://prasiddhadshrestha.github.io/spadio/) |
-| **[strata](https://github.com/prasiddhadshrestha/strata)** | Python, Pydantic v2, ReportLab, PyMuPDF, Matplotlib | Declarative YAML assessment compiler outputting 1/2-column print PDFs, zero-CDN offline HTML timed runners (Web Audio chimes + JSON export), and stateless mastery-streak triage (`23/23` pytest). | [Live Runner Demo](https://prasiddhadshrestha.github.io/strata/) · [![CI](https://github.com/prasiddhadshrestha/strata/actions/workflows/ci.yml/badge.svg)](https://github.com/prasiddhadshrestha/strata/actions/workflows/ci.yml) |
+| Evidence Type | Project | Stack | What It Proves ("So What?") | Live / CI |
+| :--- | :--- | :--- | :--- | :--- |
+| **Research & Eval** | **[rlhf-mode-collapse-bench](https://github.com/prasiddhadshrestha/rlhf-mode-collapse-bench)** | Python, PyTorch, PEFT, TRL, uv, pytest | Proves surface style metrics can fool automated evals (`Goodhart's Law`): `KV` prompting cut clichés and lifted Flow (`65%`) with `<= 1/50` math loss, yet a `30`-pair blind human check split `50/50` on Naturalness (`FN-06`, `49/49` pytest). | [v0.3.0](https://github.com/prasiddhadshrestha/rlhf-mode-collapse-bench/releases/tag/v0.3.0) · [![CI](https://github.com/prasiddhadshrestha/rlhf-mode-collapse-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/prasiddhadshrestha/rlhf-mode-collapse-bench/actions/workflows/ci.yml) |
+| **Deterministic Infra** | **[sieve](https://github.com/prasiddhadshrestha/sieve)** | Python, PyMuPDF, scikit-learn, Pillow, uv, pytest | Catches boilerplate, variable renames (`x^2` vs. `t^2`), and diagram conflicts offline at `22.55 ms/page` for `$0` before an LLM ever touches the PDF (`14/14` pytest, `0` ruff). | [Repo](https://github.com/prasiddhadshrestha/sieve) · [![CI](https://github.com/prasiddhadshrestha/sieve/actions/workflows/ci.yml/badge.svg)](https://github.com/prasiddhadshrestha/sieve/actions/workflows/ci.yml) |
+| **Applied Systems** | **[spadio](https://github.com/prasiddhadshrestha/spadio)** | JavaScript, Three.js, WebGL, Web Audio API, WCAG AAA | NASA Space Apps 2026 prototype turning live NASA Earth imagery (`CO2`, night lights, canopy, SST, precipitation) into accessible 2D/3D browser soundscapes (`15` unit tests). | [Live Site](https://prasiddhadshrestha.github.io/spadio/) |
+| **Applied Tooling** | **[strata](https://github.com/prasiddhadshrestha/strata)** | Python, Pydantic v2, ReportLab, PyMuPDF, Matplotlib | Compiles one YAML spec into print PDFs, zero-CDN offline timed HTML exams, and stateless mastery triage so assessments stay reproducible (`23/23` pytest). | [Live Runner Demo](https://prasiddhadshrestha.github.io/strata/) · [![CI](https://github.com/prasiddhadshrestha/strata/actions/workflows/ci.yml/badge.svg)](https://github.com/prasiddhadshrestha/strata/actions/workflows/ci.yml) |
 
 ---
 
