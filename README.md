@@ -1,6 +1,7 @@
 ### Prasiddha Das Shrestha
 
-**AI Engineering & Systems Builder** (CS & Economics @ Knox College, Class of 2029, Sophomore Standing). I investigate where intelligent systems fail, build reproducible harnesses and tools to measure them, and explain what the evidence actually changes. **Portfolio & Case Studies:** [prasi.dev](https://prasi.dev)
+**AI Engineering & Systems Builder** (CS @ Knox College, Class of 2029, Sophomore Standing). I investigate where intelligent systems fail, build reproducible harnesses and tools to measure them, and explain what the evidence actually changes. 
+**Portfolio & Case Studies:** [prasi.dev](https://prasi.dev)
 
 ---
 
