@@ -1,6 +1,6 @@
 ### Prasiddha Das Shrestha
 
-**AI Engineering & Systems Builder** (CS & Economics @ Knox College, Class of 2029, Sophomore Standing). I build and stress-test AI systems, measure where they actually break, and ship reproducible fixes. **Portfolio & Case Studies:** [prasi.dev](https://prasi.dev)
+**AI Engineering & Systems Builder** (CS @ Knox College, Class of 2029, Sophomore Standing). I build and stress-test AI systems, measure where they actually break, and ship reproducible fixes. **Portfolio & Case Studies:** [prasi.dev](https://prasi.dev)
 
 ---
 
