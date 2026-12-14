@@ -20,3 +20,5 @@
 #### Stack & Focus
 
 `Python` · `PyTorch` · `Diffusers / LoRA` · `NumPy / SciPy` · `PEFT / QLoRA / DPO` · `JavaScript` · `Web Audio API` · `PyMuPDF` · `FFmpeg` · `uv` · `pytest` · `GitHub Actions (CI/CD)`
+
+**Reach Out:** Open to Summer 2027 SWE / ML / Eval / Quant internships (`F-1 CPT`), undergraduate research, and open-source collabs · [Let's Connect](https://prasi.dev/about#connect) · [LinkedIn](https://www.linkedin.com/in/prasiddha-das-shrestha) · `pshrestha@knox.edu`
