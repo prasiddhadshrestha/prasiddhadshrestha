@@ -2,6 +2,8 @@
 
 CS @ Knox '29. I build evals and measure where AI systems break. **Portfolio & Case Studies:** [prasi.dev](https://prasi.dev)
 
+*Built late Nov to Dec 2026, after planning it through the fall term.*
+
 ---
 
 #### Selected Projects
